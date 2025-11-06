@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:dataform="clr-namespace:Syncfusion.Maui.DataForm;assembly=Syncfusion.Maui.DataForm"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Syncfusion_MAUI_2"
+             x:Class="Syncfusion_MAUI_2.PersonalInformation"
+             Title="PersonalInformation">
+    
+    <ContentPage.BindingContext>
+        <local:DataFormViewModel />
+    </ContentPage.BindingContext>
+
+    <ContentPage.Content>
+        <Grid RowDefinitions="*,Auto">
+            <dataform:SfDataForm x:Name="dataForm"
+                             Grid.Row="0"
+                             DataObject="{Binding ContactInfo}"
+                             LayoutType="TextInputLayout"
+                             ValidationMode="Manual"/>
+            <!--ValidationMode="Manual" 是按submit后才验证Form的意思，通过Clicked="saveButton_Clicked" = this.dataForm.Validate();-->
+            <Button Text="Save" 
+                x:Name="saveButton"
+                Grid.Row="1"
+                HeightRequest="40"
+                WidthRequest="200"
+                HorizontalOptions="Center"
+                Clicked="saveButton_Clicked"
+                Margin="10" />
+        </Grid>
+    </ContentPage.Content>
+
+</ContentPage>

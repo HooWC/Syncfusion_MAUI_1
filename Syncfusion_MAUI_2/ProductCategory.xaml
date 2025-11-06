@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:listview="clr-namespace:Syncfusion.Maui.ListView;assembly=Syncfusion.Maui.ListView"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Syncfusion_MAUI_2.ProductCategory"
+             xmlns:local="clr-namespace:Syncfusion_MAUI_2"
+             Title="ProductCategory">
+    
+    <ContentPage.BindingContext>
+        <local:LinearLayoutViewModel />
+    </ContentPage.BindingContext>
+    
+    <ContentPage.Content>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <listview:SfListView x:Name="listView" 
+                                 ItemsSource="{Binding ListCategoryDetails}"
+                                 Grid.Row="1"
+                                 ItemSize="94"
+                                 ScrollBarVisibility="Always"
+                                 SelectionMode="None">
+                <listview:SfListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="1" />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="94" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Row="0"
+                                    Grid.Column="0"
+                                    Stroke="Transparent"
+                                    StrokeShape="RoundRectangle 4"
+                                    Background="Transparent"
+                                    HeightRequest="72"
+                                    HorizontalOptions="Center"
+                                    WidthRequest="72">
+                                <Image Aspect="Fill"
+                                       HeightRequest="72"
+                                       HorizontalOptions="Center"
+                                       Source="{Binding CategoryImage}"
+                                       VerticalOptions="Fill"
+                                       WidthRequest="72" />
+                            </Border>
+
+                            <Grid Grid.Row="0"
+                                  Grid.Column="1"
+                                  VerticalOptions="Center">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="60" />
+                                </Grid.ColumnDefinitions>
+                                <Label Grid.Row="0"
+                                       Grid.Column="0"
+                                       CharacterSpacing="0.1"
+                                       FontFamily="Roboto-Medium"
+                                       LineBreakMode="WordWrap"
+                                       Text="{Binding CategoryName}"
+                                       TextColor="#DE000000"/>
+
+                                <Label Grid.Row="1"
+                                       Grid.Column="0"
+                                       Margin="0,4,0,0"
+                                       CharacterSpacing="0.1"
+                                       FontFamily="Roboto-Regular"
+                                       FontSize="14"
+                                       LineBreakMode="WordWrap"
+                                       Text="{Binding CategoryDescription}"
+                                       TextColor="#666666"/>
+                            </Grid>
+
+                            <BoxView Grid.Row="1"
+                                     Grid.Column="0"
+                                     Grid.ColumnSpan="2"
+                                     BackgroundColor="LightGray"
+                                     HeightRequest="1"
+                                     VerticalOptions="End"/>
+
+                        </Grid>
+                    </DataTemplate>
+                </listview:SfListView.ItemTemplate>
+            </listview:SfListView>
+        </Grid>
+    </ContentPage.Content>
+    
+</ContentPage>
