@@ -6,6 +6,6 @@
     xmlns:local="clr-namespace:Syncfusion_MAUI_2"
     Shell.FlyoutBehavior="Flyout">
 
-    <ShellContent Title = "Autocomplete" ContentTemplate = "{DataTemplate local:PersonalInformation}" Route ="PersonalInformation" /> 
+    <ShellContent Title = "Autocomplete" ContentTemplate = "{DataTemplate local:ProductCategory}" Route ="ProductCategory" /> 
 
 </Shell>

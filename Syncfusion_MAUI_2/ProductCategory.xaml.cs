@@ -62,6 +62,42 @@ public class CategoryRepository
                 Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
                 CategoryImage = ""
             },
+            new
+            {
+                CategoryName = "Fashion",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
+            new
+            {
+                CategoryName = "Books",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
+            new
+            {
+                CategoryName = "Electronics",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
+            new
+            {
+                CategoryName = "Luggage",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
+            new
+            {
+                CategoryName = "Toys",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
+            new
+            {
+                CategoryName = "Watches",
+                Description = "Buy Footwear, Clothing and Fashion Accessories online for Men, Women and kids.",
+                CategoryImage = ""
+            },
         };
 
         for(int i = 0; i < categories.Length; i++)
